@@ -1,0 +1,12 @@
+{
+  "name": "node-web-server",
+  "version": "1.0.0",
+  "description": "A simple Node.js web server with routing",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "",
+  "license": "ISC"
+}
